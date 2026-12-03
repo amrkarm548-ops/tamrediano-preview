@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تمريضيانو — تعلم التمريض بوضوح</title>
+<meta name="description" content="منصة تعلم تمريض عربية: من أول محاضرة إلى جوائز المهارات.">
+<link rel="icon" href="assets/logo-160.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<!-- ================================================================= NAV -->
+<header class="nav-shell">
+  <nav class="nav" id="nav" aria-label="التنقل الرئيسي">
+    <a class="brand" href="home.html">
+      <img src="assets/logo.png" alt="شعار تمريضيانو" width="38" height="38">
+      <span class="wordmark">تمريضيانو</span>
+    </a>
+
+    <span class="nav-pill" id="navPill" aria-hidden="true"></span>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="home.html" aria-current="page">الرئيسية</a></li>
+      <li><a href="#spaces">المسارات</a></li>
+      <li><a href="#library">المكتبة</a></li>
+      <li><a href="#cta">ماذا بعد؟</a></li>
+      <li><a href="#about">من نحن</a></li>
+    </ul>
+
+    <div class="nav-auth">
+      <a class="btn btn--ghost nav-btn" href="index.html">تسجيل</a>
+      <a class="btn btn--primary nav-btn" href="index.html#new">تسجيل جديد</a>
+    </div>
+
+    <div class="nav-menu" id="navMenu">
+      <a href="home.html" aria-current="page">الرئيسية</a>
+      <a href="#spaces">المسارات</a>
+      <a href="#library">المكتبة</a>
+      <a href="#cta">ماذا بعد؟</a>
+      <a href="#about">من نحن</a>
+    </div>
+
+    <button class="nav-burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="navMenu">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+  </nav>
+</header>
+
+<!-- ================================================================= TOP -->
+<div class="top">
+  <div class="scene" aria-hidden="true"></div>
+
+  <!-- blossom falling BEHIND the figures: coded spans, no bitmap -->
+  <div class="petals petals--back" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <section class="hero wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow hero-eyebrow">منصة تعلم تمريض عربية</p>
+
+        <h1 class="hero-title">
+          تعلم التمريض بوضوح.<br>
+          من أول محاضرة<br>
+          إلى جوائز المهارات.
+        </h1>
+
+        <p class="hero-lead">
+          مساعدتك الدراسية الذكية في عالم التمريض، يمكنك من متابعتك ومساعدتك
+          في حضور محاضرة محترفي فعلياً.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="index.html#new">انضم إلينا</a>
+          <a class="btn btn--ghost" href="#about">من نحن</a>
+        </div>
+      </div>
+
+      <div class="hero-figs-wrap">
+        <div class="hero-figs">
+          <img class="fig-doctor" src="assets/char-doctor.png" alt="ممرض يشرح المحتوى" width="418" height="965">
+          <img class="fig-abaza"  src="assets/char-abaza.png"  alt="مدرّب تمريض" width="425" height="997">
+          <img class="fig-robot"  src="assets/char-robot.png"  alt="المساعد الذكي" width="346" height="669">
+          <img class="fig-child"  src="assets/char-child.png"  alt="طالب تمريض بعدسة" width="339" height="789">
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- coded ribbon crest: one SVG carries the wave the figures are cut on -->
+  <svg class="hero-ribbon" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="ribbonFill" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#DCC5FC" stop-opacity=".97"/>
+        <stop offset=".30" stop-color="#AC82F2" stop-opacity=".96"/>
+        <stop offset=".62" stop-color="#7C4DEE" stop-opacity=".96"/>
+        <stop offset="1" stop-color="#6B33D9" stop-opacity="1"/>
+      </linearGradient>
+      <linearGradient id="ribbonEdge" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/>
+        <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/>
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity=".5"/>
+      </linearGradient>
+    </defs>
+    <!-- wide crest for the desktop page … -->
+    <path class="rb-d" d="M0,86 C180,40 360,132 560,112 C760,92 900,26 1080,42 C1260,58 1360,104 1440,88 L1440,170 L0,170 Z" fill="url(#ribbonFill)"/>
+    <path class="rb-d" d="M0,86 C180,40 360,132 560,112 C760,92 900,26 1080,42 C1260,58 1360,104 1440,88" fill="none" stroke="url(#ribbonEdge)" stroke-width="2.5"/>
+    <!-- … and a flatter one for the phone, where the same wave squeezed into
+         375px would collapse into a squiggle -->
+    <path class="rb-m" d="M0,128 C160,118 340,140 520,130 C700,120 860,116 1040,124 C1220,132 1330,140 1440,130 L1440,170 L0,170 Z" fill="url(#ribbonFill)"/>
+    <path class="rb-m" d="M0,128 C160,118 340,140 520,130 C700,120 860,116 1040,124 C1220,132 1330,140 1440,130" fill="none" stroke="url(#ribbonEdge)" stroke-width="2.5"/>
+  </svg>
+
+  <!-- the ribbon's opaque skirt: it reaches below the figures' feet so the
+       crest itself is what cuts them — no mask, so the cut follows the curve
+       at every window width -->
+  <div class="hero-skirt" aria-hidden="true"></div>
+
+  <!-- ------------------------------------------------------------ journey -->
+  <div class="journey wrap">
+    <div class="journey-track">
+      <div class="step">
+        <span class="step-disc"><img src="assets/icons3/cap.png" alt="" width="62" height="62"></span>
+        <span>تعلم أكاديمي</span>
+      </div>
+      <span class="step-link" aria-hidden="true"></span>
+      <div class="step">
+        <span class="step-disc"><img src="assets/icons3/gear.png" alt="" width="62" height="62"></span>
+        <span>التدريب</span>
+      </div>
+      <span class="step-link" aria-hidden="true"></span>
+      <div class="step">
+        <span class="step-disc"><img src="assets/icons3/growth.png" alt="" width="62" height="62"></span>
+        <span>التطوير</span>
+      </div>
+      <span class="step-link" aria-hidden="true"></span>
+      <div class="step">
+        <span class="step-disc"><img src="assets/icons3/checklist.png" alt="" width="62" height="62"></span>
+        <span>التقييم</span>
+      </div>
+      <span class="step-link" aria-hidden="true"></span>
+      <div class="step">
+        <span class="step-disc"><img src="assets/icons3/trophy.png" alt="" width="62" height="62"></span>
+        <span>جوائز المهارات</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- blossom falling IN FRONT of the figures, swept across at an angle -->
+  <div class="petals petals--front" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span>
+  </div>
+
+</div>
+
+<!-- the wavy divider that used to sit between the journey and "المسارات" read as a
+     random squiggle on a flat field — the two bands now meet on a plain colour fade
+     (site.css: .top::after) -->
+
+<!-- ================================================================= SPACES -->
+<section class="section section--spaces" id="spaces">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">المسارات</p>
+      <h2>ست مساحات ورحلة واحدة</h2>
+      <p>كل ما تحتاجه لرحلتك في مكان واحد — مساعدتك في رحلتك الأكاديمية في كل التفاصيل.</p>
+    </div>
+
+    <div class="cards-6">
+      <article class="card card--feature">
+        <div class="card-art"><img src="assets/icons3/desk.png" alt=""></div>
+        <span class="card-play" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
+        </span>
+        <div class="card-body">
+          <h3>مساحتي</h3>
+          <p>محطة خاصة بك مع تجربة مصممة لك.</p>
+          <a class="card-link" href="#">مساحتي
+            <svg class="arw" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
+          </a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-ico"><img src="assets/icons3/folder.png" alt=""></div>
+        <div>
+          <h3>النظام الأكاديمي</h3>
+          <p>محتوى أكاديمي بجودة عالية.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-ico"><img src="assets/icons3/target.png" alt=""></div>
+        <div>
+          <h3>استوديو الذكاء</h3>
+          <p>محتوى ذكي وفعّال.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-ico"><img src="assets/icons3/flasks.png" alt=""></div>
+        <div>
+          <h3>التدريب والتقييم</h3>
+          <p>تدريب في بيئة محاكاة واقعية وتقييم مستمر.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-ico"><img src="assets/icons3/easel.png" alt=""></div>
+        <div>
+          <h3>تقدمي</h3>
+          <p>تابع مسارك الدراسي، وشاهد تقدمك خطوة بخطوة.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-ico"><img src="assets/icons3/trophy.png" alt=""></div>
+        <div>
+          <h3>عالم تمريضيانو</h3>
+          <p>مقاطع ومحتوى يتمحور حول تخصصك.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= LIBRARY
+     DOM order L, M, P, E — in RTL that renders left-to-right as E, P, M, L -->
+<section class="section section--library" id="library">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">المكتبة</p>
+      <h2>مكتبتك تجمع كل ملفاتك</h2>
+      <p>حمّل ملفاتك الدراسية من مصادرك، وراجع منها في أي وقت ومن أي جهاز.</p>
+    </div>
+
+    <div class="lib-grid">
+      <article class="lib">
+        <div class="lib-ico"><img src="assets/icons3/laptop.png" alt=""></div>
+        <h3>معك في كل الأجهزة</h3>
+        <p>افتح مكتبتك من الكمبيوتر أو الموبايل، وتابع دراستك من أي مكان.</p>
+      </article>
+
+      <article class="lib">
+        <div class="lib-ico"><img src="assets/icons3/calendar.png" alt=""></div>
+        <h3>مراجعة صوتية</h3>
+        <p>اسمع ملخصات الدروس، وراجع وأنت في الطريق.</p>
+      </article>
+
+      <article class="lib">
+        <div class="lib-ico"><img src="assets/icons3/openbook.png" alt=""></div>
+        <h3>راجع بسرعة</h3>
+        <p>ملخصات قصيرة تجمع لك أهم النقاط قبل الامتحان.</p>
+      </article>
+
+      <article class="lib">
+        <div class="lib-ico"><img src="assets/icons3/books.png" alt=""></div>
+        <h3>ملفاتك في مكان واحد</h3>
+        <p>ارفع ملفاتك الدراسية من مصادرك، واجمعها في مكتبتك.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= CTA
+     reference is mirrored: logo far LEFT, copy middle, characters RIGHT.
+     RTL flex places the first DOM child at the right, so order = figs, copy, logo. -->
+<section class="section section--cta" id="cta">
+  <div class="wrap">
+    <div class="cta-band">
+      <div class="cta-figs" aria-hidden="true">
+        <img class="c1" src="assets/char-doctor.png" alt="">
+        <img class="c2" src="assets/char-abaza.png" alt="">
+        <img class="c3" src="assets/char-robot.png" alt="">
+        <img class="c4" src="assets/char-child.png" alt="">
+      </div>
+
+      <div class="cta-copy">
+        <h2>ماذا بعد؟</h2>
+        <p>انضم الآن إلى مجتمع تمريضيانو، وابدأ رحلتك الدراسية مع منصة صُممت لتناسبك.</p>
+        <a class="btn" href="index.html">انضم إلى فريق تمريضيانو
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.2-4.4-9.3-8.4A5.2 5.2 0 0 1 12 6.2a5.2 5.2 0 0 1 9.3 6.4C19.2 16.6 12 21 12 21Z"/></svg>
+        </a>
+      </div>
+
+      <div class="cta-logo">
+        <img src="assets/logo.png" alt="شعار تمريضيانو">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================= FOOTER -->
+<footer class="footer" id="about">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="brand" href="home.html">
+          <img src="assets/logo.png" alt="شعار تمريضيانو" width="38" height="38">
+          <span class="wordmark">تمريضيانو</span>
+        </a>
+        <p>منصة تعليمية عربية لطلاب التمريض: مسارات دراسية، بنوك أسئلة، تدريب وتقييم، ومكتبة تجمع ملفاتك في مكان واحد.</p>
+      </div>
+
+      <div class="foot-col">
+        <h4>المنصة</h4>
+        <ul>
+          <li><a href="home.html">الرئيسية</a></li>
+          <li><a href="#spaces">المسارات</a></li>
+          <li><a href="#library">المكتبة</a></li>
+          <li><a href="#cta">ماذا بعد؟</a></li>
+        </ul>
+      </div>
+
+      <div class="foot-col">
+        <h4>الحقوق والمساعدة</h4>
+        <ul>
+          <li><a href="legal.html">حقوق الملكية</a></li>
+          <li><a href="legal.html#privacy">سياسة الخصوصية</a></li>
+          <li><a href="https://mail.google.com/mail/?view=cm&fs=1&to=Tamredeano.help%40protonmail.com" target="_blank" rel="noopener">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bar">
+      <span class="made">صُنع بحب من فريق تمريضيانو
+        <svg class="hf" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.2-4.4-9.3-8.4A5.2 5.2 0 0 1 12 6.2a5.2 5.2 0 0 1 9.3 6.4C19.2 16.6 12 21 12 21Z"/></svg>
+      </span>
+      <span class="dev-by">Developed by
+        <img src="assets/nilo.png" alt="NILO" width="84" height="26">
+      </span>
+      <span>© جميع الحقوق محفوظة تمريضيانو</span>
+    </div>
+  </div>
+</footer>
+
+<!-- floating brand mark — always on screen, bottom-left -->
+<a class="brand-fab" href="home.html" aria-label="NILO — تمريضيانو">
+  <img src="assets/nilo.png" alt="NILO" width="112" height="35">
+</a>
+
+<script>
+  (function () {
+    var nav = document.getElementById('nav');
+    var burger = document.getElementById('burger');
+    var links = document.getElementById('navLinks');
+    var pill = document.getElementById('navPill');
+    if (!nav || !burger || !links) return;
+
+    var syncPill = null;          // filled in by the pill block below
+
+    var setOpen = function (open) {
+      nav.setAttribute('data-open', open ? 'true' : 'false');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (!open && syncPill) syncPill(true);
+    };
+    burger.addEventListener('click', function () {
+      setOpen(nav.getAttribute('data-open') !== 'true');
+    });
+    links.addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.getElementById('navMenu').addEventListener('click', function (e) {
+      if (e.target.closest('a')) setOpen(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') setOpen(false);
+    });
+
+    /* the violet pill travels to whichever section the pointer is on, and
+       otherwise sits on the section the page is actually scrolled into —
+       it never falls back to الرئيسية while you are still inside a section */
+    if (pill) {
+      var items = [].slice.call(links.querySelectorAll('a'));
+      /* the ☰ menu carries the same five destinations, so its highlight has to
+         follow the same section the header pill is on — matched by href */
+      var menu = document.getElementById('navMenu');
+      var menuItems = menu ? [].slice.call(menu.querySelectorAll('a')) : [];
+      var targets = [];
+      var hovering = false;
+      var active = items[0];
+
+      var collect = function () {
+        targets = items.map(function (a) {
+          var h = a.getAttribute('href') || '';
+          var el = h.charAt(0) === '#' ? document.querySelector(h) : null;
+          return { a: a, el: el, top: el ? el.getBoundingClientRect().top + pageYOffset : 0 };
+        });
+      };
+      /* who is "current" is marked on BOTH sets: the header links (for the pill)
+         and the ☰ menu, which is the only visible one on a phone */
+      var mark = function (el) {
+        items.forEach(function (a) { a.classList.toggle('on', a === el); });
+        var href = el.getAttribute('href');
+        menuItems.forEach(function (a) {
+          if (a.getAttribute('href') === href) a.setAttribute('aria-current', 'page');
+          else a.removeAttribute('aria-current');
+        });
+      };
+      var move = function (el, instant) {
+        if (!el || !el.offsetParent) { pill.style.opacity = '0'; return; }
+        var nr = nav.getBoundingClientRect(), lr = el.getBoundingClientRect();
+        pill.classList.toggle('is-instant', !!instant);
+        pill.style.width = lr.width + 'px';
+        pill.style.height = lr.height + 'px';
+        pill.style.transform = 'translate3d(' + (lr.left - nr.left) + 'px,' +
+                               (lr.top - nr.top) + 'px,0)';
+        pill.style.opacity = '1';
+      };
+      var sync = function (instant) {
+        var y = pageYOffset + 150;                 // just under the sticky bar
+        var pick = items[0];
+        targets.forEach(function (t) { if (t.el && y >= t.top) pick = t.a; });
+        /* the page runs out of scroll before the last section's top can pass the
+           mark, so at the very bottom the last one is simply the current one */
+        var doc = document.documentElement;
+        if (pageYOffset + innerHeight >= doc.scrollHeight - 40) pick = items[items.length - 1];
+        active = pick;
+        mark(active);                       // runs even where the pill cannot be shown
+        if (!hovering) move(active, instant);
+      };
+
+      items.forEach(function (a) {
+        a.addEventListener('mouseenter', function () { hovering = true; mark(a); move(a); });
+        a.addEventListener('focus', function () { hovering = true; mark(a); move(a); });
+      });
+      links.addEventListener('mouseleave', function () { hovering = false; mark(active); move(active); });
+      addEventListener('scroll', function () { sync(true); }, { passive: true });
+      addEventListener('resize', function () { collect(); sync(true); });
+      addEventListener('load', function () { collect(); sync(true); });
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function () { collect(); sync(true); });
+      }
+      /* the disc row animates the first time it is actually seen */
+      var journey = document.querySelector('.journey');
+      if (journey && 'IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (es) {
+          es.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            en.target.classList.add('is-in');
+            io.unobserve(en.target);
+          });
+        }, { threshold: 0.25 });
+        io.observe(journey);
+      } else if (journey) {
+        journey.classList.add('is-in');
+      }
+
+      syncPill = sync;
+      collect();
+      sync(true);
+      setTimeout(function () { collect(); sync(true); }, 80);
+    }
+  })();
+</script>
+</body>
+</html>
