@@ -10,6 +10,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
+<script>
+  /* the theme is decided before the first paint, so the page never flashes
+     the day palette on its way to the night one */
+  (function(){try{var t=localStorage.getItem('tamred-theme');
+  if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+  document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
 </head>
 <body>
 
@@ -42,8 +49,22 @@
       <a href="#library">المكتبة</a>
       <a href="#cta">ماذا بعد؟</a>
       <a href="#about">من نحن</a>
+      <a class="m-auth m-auth--ghost" href="index.html">تسجيل</a>
+      <a class="m-auth m-auth--primary" href="index.html#new">تسجيل جديد</a>
     </div>
 
+    <button class="nav-theme" id="themeBtn" type="button" aria-label="الوضع الليلي" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+        <circle class="t-core" cx="12" cy="12" r="5"/>
+        <g class="t-rays">
+          <line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/>
+          <line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/>
+          <line x1="4.6" y1="4.6" x2="6.4" y2="6.4"/><line x1="17.6" y1="17.6" x2="19.4" y2="19.4"/>
+          <line x1="4.6" y1="19.4" x2="6.4" y2="17.6"/><line x1="17.6" y1="6.4" x2="19.4" y2="4.6"/>
+        </g>
+        <path class="t-moon" d="M20.6 14.3A8.7 8.7 0 1 1 9.9 3.3a6.75 6.75 0 0 0 10.7 11z" fill="currentColor" stroke="none"/>
+      </svg>
+    </button>
     <button class="nav-burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="navMenu">
       <span class="bar"></span><span class="bar"></span><span class="bar"></span>
     </button>
@@ -98,20 +119,20 @@
   <svg class="hero-ribbon" viewBox="0 0 1440 170" preserveAspectRatio="none" aria-hidden="true">
     <defs>
       <linearGradient id="ribbonFill" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#DCC5FC" stop-opacity=".97"/>
-        <stop offset=".30" stop-color="#AC82F2" stop-opacity=".96"/>
-        <stop offset=".62" stop-color="#7C4DEE" stop-opacity=".96"/>
-        <stop offset="1" stop-color="#6B33D9" stop-opacity="1"/>
+        <stop class="rf1" offset="0" stop-color="#DCC5FC" stop-opacity=".97"/>
+        <stop class="rf2" offset=".30" stop-color="#AC82F2" stop-opacity=".96"/>
+        <stop class="rf3" offset=".62" stop-color="#7C4DEE" stop-opacity=".96"/>
+        <stop class="rf4" offset="1" stop-color="#6B33D9" stop-opacity="1"/>
       </linearGradient>
       <linearGradient id="ribbonEdge" x1="0" y1="0" x2="1" y2="0">
-        <stop offset="0" stop-color="#FFFFFF" stop-opacity=".55"/>
-        <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/>
-        <stop offset="1" stop-color="#FFFFFF" stop-opacity=".5"/>
+        <stop class="re1" offset="0" stop-color="#FFFFFF" stop-opacity=".55"/>
+        <stop class="re2" offset=".5" stop-color="#FFFFFF" stop-opacity=".95"/>
+        <stop class="re3" offset="1" stop-color="#FFFFFF" stop-opacity=".5"/>
       </linearGradient>
     </defs>
     <!-- wide crest for the desktop page … -->
-    <path class="rb-d" d="M0,86 C180,40 360,132 560,112 C760,92 900,26 1080,42 C1260,58 1360,104 1440,88 L1440,170 L0,170 Z" fill="url(#ribbonFill)"/>
-    <path class="rb-d" d="M0,86 C180,40 360,132 560,112 C760,92 900,26 1080,42 C1260,58 1360,104 1440,88" fill="none" stroke="url(#ribbonEdge)" stroke-width="2.5"/>
+    <path class="rb-d" d="M0,86 C180,40 360,132 560,112 C760,92 900,48 1080,54 C1260,64 1360,104 1440,88 L1440,170 L0,170 Z" fill="url(#ribbonFill)"/>
+    <path class="rb-d" d="M0,86 C180,40 360,132 560,112 C760,92 900,48 1080,54 C1260,64 1360,104 1440,88" fill="none" stroke="url(#ribbonEdge)" stroke-width="2.5"/>
     <!-- … and a flatter one for the phone, where the same wave squeezed into
          375px would collapse into a squiggle -->
     <path class="rb-m" d="M0,128 C160,118 340,140 520,130 C700,120 860,116 1040,124 C1220,132 1330,140 1440,130 L1440,170 L0,170 Z" fill="url(#ribbonFill)"/>
@@ -462,5 +483,6 @@
     }
   })();
 </script>
+<script src="js/theme.js"></script>
 </body>
 </html>

@@ -4,11 +4,18 @@
    no new type size, no new shadow.
    ============================================================ */
 
+/* this page carries a second accent of its own — the pink of the notice
+   boxes. It is tokenised here so the night block in site.css moves it with
+   everything else. */
+:root{ --pink-a:255,214,240; --pink-b:226,120,178; --pink-ink:var(--pink-ink); --pink-ink-b:var(--pink-ink-b); }
+:root[data-theme="dark"]{ --pink-a:150,110,255; --pink-b:150,110,255;
+  --pink-ink:#D7C7FF; --pink-ink-b:#EBE3FF; }
+
 .legal-top{
   position:relative; overflow:hidden;
   padding:150px 0 64px;
   background:
-    radial-gradient(70% 120% at 88% -10%, rgba(255,214,240,.55) 0%, rgba(255,214,240,0) 62%),
+    radial-gradient(70% 120% at 88% -10%, rgba(var(--pink-a),.55) 0%, rgba(var(--pink-a),0) 62%),
     linear-gradient(180deg,var(--lav-0) 0%,var(--sect-a) 68%,var(--sect-b) 100%);
 }
 .legal-top .wrap{ position:relative; z-index:1; }
@@ -27,7 +34,7 @@
 .legal-meta span{
   display:inline-flex; align-items:center; gap:8px;
   padding:7px 14px; border-radius:var(--r-pill);
-  background:rgba(255,255,255,.86); border:1px solid var(--line);
+  background:var(--surf); border:1px solid var(--line);
   box-shadow:var(--sh-1);
   font-size:13.5px; font-weight:600; color:var(--ink-mute);
 }
@@ -36,9 +43,9 @@
 /* draft marker — every bracket in the text is a fact only the owner can supply */
 .ph{
   display:inline-block; padding:0 6px; border-radius:6px;
-  background:rgba(255,214,240,.55);
-  border:1px dashed rgba(226,120,178,.75);
-  color:#8A2E5E; font-weight:700; font-size:.94em;
+  background:rgba(var(--pink-a),.55);
+  border:1px dashed rgba(var(--pink-b),.75);
+  color:var(--pink-ink-b); font-weight:700; font-size:.94em;
 }
 
 /* ------------------------------------------------------------- the layout */
@@ -50,7 +57,7 @@
 .legal-index{
   position:sticky; top:96px;
   padding:22px; border-radius:var(--r-l);
-  background:rgba(255,255,255,.82); border:1px solid var(--line);
+  background:var(--surf); border:1px solid var(--line);
   box-shadow:var(--sh-2); backdrop-filter:blur(6px);
 }
 .legal-index h2{
@@ -69,7 +76,7 @@
   content:counter(ix); flex:0 0 18px; text-align:center;
   font-size:11.5px; font-weight:800; color:var(--v-500);
 }
-.legal-index a:hover{ background:rgba(124,77,238,.09); color:var(--ink); }
+.legal-index a:hover{ background:var(--hint); color:var(--ink); }
 
 .legal-doc{ min-width:0; }
 .legal-doc section{
@@ -105,11 +112,11 @@
 .note{
   margin-top:16px; padding:16px 18px;
   border-radius:var(--r-m);
-  background:linear-gradient(180deg,rgba(255,214,240,.34),rgba(255,214,240,.14));
-  border:1px solid rgba(226,120,178,.28);
-  font-size:15px; line-height:1.95; color:#6B2A50;
+  background:linear-gradient(180deg,rgba(var(--pink-a),.34),rgba(var(--pink-a),.14));
+  border:1px solid rgba(var(--pink-b),.28);
+  font-size:15px; line-height:1.95; color:var(--pink-ink);
 }
-.note b{ color:#8A2E5E; }
+.note b{ color:var(--pink-ink-b); }
 
 .legal-cta{
   margin-top:8px; padding:26px 30px;

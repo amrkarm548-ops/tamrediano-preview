@@ -12,6 +12,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/legal.css">
+<script>
+  /* the theme is decided before the first paint, so the page never flashes
+     the day palette on its way to the night one */
+  (function(){try{var t=localStorage.getItem('tamred-theme');
+  if(!t)t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+  document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
 </head>
 <body class="page-legal">
 
@@ -34,6 +41,28 @@
     <div class="nav-auth">
       <a class="btn btn--ghost nav-btn" href="index.html">تسجيل</a>
       <a class="btn btn--primary nav-btn" href="index.html#new">تسجيل جديد</a>
+    </div>
+
+    <button class="nav-theme" id="themeBtn" type="button" aria-label="الوضع الليلي" aria-pressed="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+        <circle class="t-core" cx="12" cy="12" r="5"/>
+        <g class="t-rays">
+          <line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/>
+          <line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/>
+          <line x1="4.6" y1="4.6" x2="6.4" y2="6.4"/><line x1="17.6" y1="17.6" x2="19.4" y2="19.4"/>
+          <line x1="4.6" y1="19.4" x2="6.4" y2="17.6"/><line x1="17.6" y1="6.4" x2="19.4" y2="4.6"/>
+        </g>
+        <path class="t-moon" d="M20.6 14.3A8.7 8.7 0 1 1 9.9 3.3a6.75 6.75 0 0 0 10.7 11z" fill="currentColor" stroke="none"/>
+      </svg>
+    </button>
+    <div class="nav-menu" id="navMenu">
+      <a href="home.html" aria-current="page">الرئيسية</a>
+      <a href="home.html#spaces">المسارات</a>
+      <a href="home.html#library">المكتبة</a>
+      <a href="home.html#cta">ماذا بعد؟</a>
+      <a href="home.html#about">من نحن</a>
+      <a class="m-auth m-auth--ghost" href="index.html">تسجيل</a>
+      <a class="m-auth m-auth--primary" href="index.html#new">تسجيل جديد</a>
     </div>
 
     <button class="nav-burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="navMenu">
@@ -361,5 +390,6 @@
     });
   })();
 </script>
+<script src="js/theme.js"></script>
 </body>
 </html>

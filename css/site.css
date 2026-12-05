@@ -56,9 +56,153 @@
   --font-d:'Almarai','Cairo',system-ui,sans-serif;
   --font-b:'Almarai','Cairo',system-ui,sans-serif;
 
+  /* every surface, so a theme is one block of values and no rule carries a
+     colour of its own — the night mode below changes only this layer */
+  --surf:rgba(255,255,255,.82);          /* the glass bar */
+  --surf-2:rgba(248,243,255,.93);        /* the glass menu, far stop */
+  --surf-strong:rgba(255,255,255,.97);   /* the menu's near stop, the card top */
+  --surf-line:rgba(255,255,255,.75);     /* a white edge on glass */
+  --surf-line-2:rgba(255,255,255,.85);
+  --surf-hi:rgba(255,255,255,.95);       /* the 1px inset that catches the light */
+  --surf-hi-2:rgba(255,255,255,.9);
+  --card-b:rgba(240,232,255,.92);        /* the card gradient's far stop */
+  --card-gloss:rgba(255,255,255,.62);    /* the sheen that crosses a card */
+  --card-teal:rgba(96,226,214,.30);      /* the cool corner of a card */
+  --tile:rgba(255,255,255,.94);          /* a library tile */
+  --disc-1:#FFFFFF; --disc-2:rgba(255,255,255,.92);
+  --disc-3:rgba(233,220,252,.94); --disc-4:rgba(206,178,246,.98);
+  --disc-hi:rgba(255,255,255,.9);
+  --skirt:linear-gradient(180deg,#6B33D9 0%,#7A45DF 34%,#E8D6FA 100%);
+  --skirt-m:linear-gradient(180deg,#6B33D9 0%,#6B33D9 40%,#CFAFF8 72%,#E8D6FA 100%);
+  --rib-1:#DCC5FC; --rib-2:#AC82F2; --rib-3:#7C4DEE; --rib-4:#6B33D9;
+  --rib-edge:#FFFFFF;
+  --petal-1:#FDE3F0; --petal-2:#F6B6D6; --petal-3:#E989BB;
+  --mist-a:255,214,239;                  /* the haze behind the hero's words */
+  --mist-b:252,236,255;
+  --fig-shadow:rgba(43,10,110,.20);
+  --ico-shadow:rgba(43,10,110,.18);
+  --scene-veil-a:rgba(239,220,253,.18);
+  --scene-veil-b:rgba(233,216,251,.32);
+  --pick:rgba(124,77,238,.12);           /* a hover / focus wash */
+  --pick-2:rgba(124,77,238,.14);
+  --hint:rgba(124,77,238,.09);
+  --ghost-bg:rgba(255,255,255,.68);
+  --scene-veil-mid:rgba(239,220,253,0);
+  --rib-shadow:rgba(40,20,90,.16);
+  --disc-shadow:rgba(43,10,110,.42);
+  --disc-shadow-h:rgba(43,10,110,.5);
+  --dash:rgba(124,77,238,.55);
+  --lib-m:#E4CDFB; --cta-m:#E4C9FB;
+  --foot-m1:#EEDDFB; --foot-m2:#DDC0FA;
+  --heart:#E0459A; --fab-sh:rgba(43,10,110,.28);
+
   --ease:cubic-bezier(.22,.61,.36,1);
   --dur:240ms;
 }
+
+/* ============================================================ night mode
+   The brand is violet, so the dark theme is a deep violet ink — never black.
+   The accent and the two illustrated cards (the CTA band, the featured tile)
+   are already dark and stay as they are; everything else is re-derived from
+   the surface tokens above, so no rule needed a second version. */
+:root[data-theme="dark"]{
+  color-scheme:dark;
+
+  --v-900:#EDE4FF; --v-800:#F3EDFF; --v-700:#C4ACFF; --v-600:#A98BFF;
+  --v-500:#8E63F5; --v-400:#6E4FB8; --v-300:#54398F;
+
+  --lav-0:#170C33; --lav-1:#1A0E39; --lav-2:#1C0F3C; --lav-3:#1E1140;
+  --band:#1B0E38;
+  --sect-a:#150A2E; --sect-b:#120826;
+  --lib-a:#1A0E36; --lib-b:#22133F;
+  --foot-a:#170C2E; --foot-b:#2A1553;
+
+  --paper:#1C1136;
+  --ink:var(--v-800); --ink-soft:#C9BBEC; --ink-mute:#9D8BC8;
+
+  --line:rgba(255,255,255,.10); --line-2:rgba(255,255,255,.18);
+
+  --sh-1:0 1px 2px rgba(0,0,0,.55);
+  --sh-2:0 3px 10px -2px rgba(0,0,0,.5), 0 12px 28px -16px rgba(0,0,0,.75);
+  --sh-3:0 10px 28px -10px rgba(0,0,0,.55), 0 34px 64px -34px rgba(0,0,0,.85);
+  --sh-4:0 22px 48px -22px rgba(0,0,0,.6), 0 64px 120px -64px rgba(0,0,0,.9);
+  --glow:0 10px 26px -10px rgba(124,77,238,.5);
+
+  --surf:rgba(34,21,68,.78);
+  --surf-2:rgba(30,18,62,.94);
+  --surf-strong:rgba(47,30,90,.97);
+  --surf-line:rgba(255,255,255,.12);
+  --surf-line-2:rgba(255,255,255,.14);
+  --surf-hi:rgba(255,255,255,.07);
+  --surf-hi-2:rgba(255,255,255,.14);
+  --card-b:rgba(32,18,66,.95);
+  --card-gloss:rgba(255,255,255,.07);
+  --card-teal:rgba(96,226,214,.20);
+  --tile:rgba(43,26,82,.94);
+  --disc-1:#5B3AAE; --disc-2:rgba(58,36,110,.96);
+  --disc-3:rgba(40,24,80,.98); --disc-4:rgba(30,18,62,1);
+  --disc-hi:rgba(255,255,255,.10);
+  --skirt:linear-gradient(180deg,#3E1E8C 0%,#351A7C 34%,#1B0E38 100%);
+  --skirt-m:linear-gradient(180deg,#3E1E8C 0%,#3E1E8C 40%,#2B1258 72%,#1B0E38 100%);
+  --rib-1:#8257E6; --rib-2:#6B3ECB; --rib-3:#5530AE; --rib-4:#43208F;
+  --rib-edge:#B99BFF;
+  --petal-1:#8A5BB8; --petal-2:#A46BC6; --petal-3:#6E4A9E;
+  --mist-a:74,39,150;
+  --mist-b:58,30,122;
+  --fig-shadow:rgba(0,0,0,.55);
+  --ico-shadow:rgba(0,0,0,.5);
+  --scene-veil-a:rgba(23,12,51,.55);
+  --scene-veil-b:rgba(27,14,56,.75);
+  --pick:rgba(169,139,255,.14);
+  --pick-2:rgba(169,139,255,.16);
+  --hint:rgba(169,139,255,.10);
+  --ghost-bg:rgba(38,24,74,.78);
+  --scene-veil-mid:rgba(23,12,51,0);
+  --rib-shadow:rgba(0,0,0,.5);
+  --disc-shadow:rgba(0,0,0,.6);
+  --disc-shadow-h:rgba(0,0,0,.7);
+  --dash:rgba(169,139,255,.5);
+  --lib-m:#1E1239; --cta-m:#1D1039;
+  --foot-m1:#1E1040; --foot-m2:#251348;
+  --heart:#FF6FB5; --fab-sh:rgba(0,0,0,.6);
+}
+
+/* the ribbon's own gradient lives in the page's SVG, so its stops take their
+   colour from here — one crest, both themes */
+.hero-ribbon .rf1{ stop-color:var(--rib-1); }
+.hero-ribbon .rf2{ stop-color:var(--rib-2); }
+.hero-ribbon .rf3{ stop-color:var(--rib-3); }
+.hero-ribbon .rf4{ stop-color:var(--rib-4); }
+.hero-ribbon .re1{ stop-color:var(--rib-edge); stop-opacity:.4; }
+.hero-ribbon .re2{ stop-color:var(--rib-edge); stop-opacity:.8; }
+.hero-ribbon .re3{ stop-color:var(--rib-edge); stop-opacity:.35; }
+
+/* at night the hall reads as a lit room seen from a dark street, not as a
+   bright photograph pasted onto a dark page */
+:root[data-theme="dark"] .scene{ filter:brightness(.68) saturate(1.08) contrast(1.03); }
+:root[data-theme="dark"] .hero-figs img{ filter:brightness(.94) saturate(.98); }
+:root[data-theme="dark"] .card-ico img,
+:root[data-theme="dark"] .lib-ico img,
+:root[data-theme="dark"] .step-disc img{ filter:brightness(.96); }
+:root[data-theme="dark"] .cta-logo img{ box-shadow:0 24px 48px -22px rgba(0,0,0,.85); }
+
+/* a dark card has to look lit, not painted: a violet wash from the top, the
+   same cool corner as the day theme, and a 1px edge that catches the light */
+:root[data-theme="dark"] .card{
+  background:
+    radial-gradient(92% 82% at 86% 0%, var(--card-teal) 0%, rgba(96,226,214,0) 58%),
+    radial-gradient(130% 96% at 50% -24%, rgba(146,104,255,.26) 0%, rgba(146,104,255,0) 62%),
+    linear-gradient(180deg, var(--surf-strong) 0%, var(--card-b) 100%);
+  box-shadow:var(--sh-2), inset 0 1px 0 rgba(255,255,255,.09);
+}
+:root[data-theme="dark"] .lib{
+  background:
+    radial-gradient(120% 90% at 50% -20%, rgba(146,104,255,.22) 0%, rgba(146,104,255,0) 62%),
+    var(--tile);
+  box-shadow:var(--sh-2), inset 0 1px 0 rgba(255,255,255,.08);
+}
+/* the pale buttons read as their own surface at night rather than as light */
+:root[data-theme="dark"] .btn--ghost{ background:var(--surf-strong); color:var(--v-700); }
 
 /* ---------------------------------------------------------------- reset */
 *,*::before,*::after{ box-sizing:border-box; }
@@ -156,11 +300,11 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   display:flex; align-items:center; gap:6px;
   margin-top:32px; height:64px; padding:0 12px 0 16px;
   border-radius:var(--r-pill);
-  background:rgba(255,255,255,.82);
+  background:var(--surf);
   -webkit-backdrop-filter:blur(18px) saturate(1.4);
   backdrop-filter:blur(18px) saturate(1.4);
-  border:1px solid rgba(255,255,255,.75);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95), var(--sh-2);
+  border:1px solid var(--surf-line);
+  box-shadow:inset 0 1px 0 var(--surf-hi), var(--sh-2);
 }
 .brand{ display:inline-flex; align-items:center; gap:10px; padding:4px 4px 4px 0; }
 .brand img{ width:38px; height:38px; border-radius:50%; }
@@ -187,6 +331,37 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 .nav-pill.is-instant{ transition:opacity 200ms linear; }
 .nav-links a{ position:relative; z-index:1; }
 
+/* the night switch — a sun that turns into a moon in place, and the theme
+   itself arrives as a circle growing out of the button */
+.nav-theme{
+  display:inline-grid; place-items:center; flex:0 0 auto;
+  width:38px; height:38px; border-radius:50%;
+  color:var(--ink-soft);
+  transition:background-color var(--dur) var(--ease), color var(--dur) var(--ease),
+             transform var(--dur) var(--ease);
+}
+.nav-theme:hover{ background:var(--pick); color:var(--v-700); }
+.nav-theme:active{ transform:scale(.9); }
+.nav-theme svg{ width:21px; height:21px; display:block; }
+.nav-theme .t-core, .nav-theme .t-rays, .nav-theme .t-moon{
+  transform-origin:12px 12px;
+  transition:opacity 300ms var(--ease), transform 460ms var(--ease);
+}
+:root:not([data-theme="dark"]) .nav-theme .t-core,
+:root:not([data-theme="dark"]) .nav-theme .t-rays{ opacity:0; transform:scale(.52) rotate(-72deg); }
+:root:not([data-theme="dark"]) .nav-theme .t-moon{ opacity:1; transform:none; }
+:root[data-theme="dark"] .nav-theme .t-core,
+:root[data-theme="dark"] .nav-theme .t-rays{ opacity:1; transform:none; }
+:root[data-theme="dark"] .nav-theme .t-moon{ opacity:0; transform:scale(.52) rotate(72deg); }
+
+/* the wipe that carries the new theme out of the button */
+::view-transition-old(root),::view-transition-new(root){ animation:none; mix-blend-mode:normal; }
+::view-transition-new(root){ animation:theme-wipe 620ms var(--ease) both; }
+@keyframes theme-wipe{
+  from{ clip-path:circle(0 at var(--wipe-x,92%) var(--wipe-y,5%)) }
+  to  { clip-path:circle(var(--wipe-r,140vmax) at var(--wipe-x,92%) var(--wipe-y,5%)) }
+}
+
 .nav-auth{ display:flex; align-items:center; gap:10px; }
 .nav-btn{ min-height:42px; padding:0 18px; font-size:14.5px; }
 .nav-burger{
@@ -194,7 +369,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   gap:5px; width:44px; height:44px; border-radius:50%; color:var(--v-700);
   transition:background-color var(--dur) var(--ease);
 }
-.nav-burger:hover{ background:rgba(124,77,238,.12); }
+.nav-burger:hover{ background:var(--pick); }
 .nav-burger .bar{
   width:20px; height:2px; border-radius:2px; background:currentColor;
   transition:transform 280ms var(--ease), opacity 200ms var(--ease);
@@ -211,22 +386,20 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   display:none;
   position:absolute; top:calc(100% + 12px); left:6px; width:266px; z-index:2;
   flex-direction:column; gap:2px; padding:10px;
-  background:linear-gradient(160deg, rgba(255,255,255,.97) 0%, rgba(248,243,255,.93) 100%);
+  background:linear-gradient(160deg, var(--surf-strong) 0%, var(--surf-2) 100%);
   -webkit-backdrop-filter:blur(22px) saturate(1.6);
   backdrop-filter:blur(22px) saturate(1.6);
-  border:1px solid rgba(255,255,255,.85);
+  border:1px solid var(--surf-line-2);
   border-radius:var(--r-m);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),
-             0 18px 40px -18px rgba(43,10,110,.38),
-             0 44px 80px -40px rgba(43,10,110,.42);
+  box-shadow:inset 0 1px 0 var(--surf-hi), var(--sh-3);
 }
 .nav[data-open="true"] .nav-menu{ display:flex; animation:menu-in 260ms var(--ease); }
 /* the little caret tying the card to the ☰ that opened it */
 .nav[data-open="true"] .nav-menu::before{
   content:""; position:absolute; top:-6px; left:22px; width:12px; height:12px;
-  background:rgba(255,255,255,.97);
-  border-left:1px solid rgba(255,255,255,.85);
-  border-top:1px solid rgba(255,255,255,.85);
+  background:var(--surf-strong);
+  border-left:1px solid var(--surf-line-2);
+  border-top:1px solid var(--surf-line-2);
   transform:rotate(45deg); border-radius:3px 0 0 0;
 }
 .nav-menu a{
@@ -241,10 +414,38 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   opacity:.55; transition:opacity var(--dur) var(--ease);
 }
 .nav-menu a:hover{
-  background:rgba(124,77,238,.14);
+  background:var(--pick-2);
   transform:translateX(-3px);
 }
 .nav-menu a:hover::after{ opacity:1; }
+/* the two account links live in the header, so the card only carries them when
+   the header has had to give them up (the phone). Down there they are not list
+   rows — they are the card's own pair of buttons, under a rule of their own. */
+.nav-menu .m-auth{
+  display:none; justify-content:center; font-weight:700; font-size:15px;
+}
+.nav-menu .m-auth::after{ display:none; }
+/* the pair is not part of the list, so a hairline sets it apart — struck across
+   the card's own inner width, exactly where the rows stop */
+.nav-menu .m-auth--ghost{
+  position:relative; margin-top:16px;
+  color:var(--v-700); background:var(--surf-strong);
+  box-shadow:inset 0 0 0 1.5px rgba(124,77,238,.45), 0 1px 2px rgba(43,10,110,.10);
+}
+.nav-menu .m-auth--ghost::before{
+  content:""; position:absolute; inset-inline:0; top:-9px; height:1px;
+  background:var(--line-2);
+}
+.nav-menu .m-auth--primary{
+  margin-top:9px;                    /* the card's 2px flex gap + this = 11px */
+  color:#fff; background:linear-gradient(180deg,#8A50E8,#6B33D9);
+  box-shadow:0 12px 26px -12px rgba(107,51,217,.95), inset 0 1px 0 rgba(255,255,255,.34);
+}
+/* a full-width button slides nowhere: the row's hover nudge is cancelled here
+   and each button gets its own quiet lift instead */
+.nav-menu .m-auth:hover{ transform:none; }
+.nav-menu .m-auth--ghost:hover{ background:var(--hint); }
+.nav-menu .m-auth--primary:hover{ background:linear-gradient(180deg,#9460EE,#7739E6); }
 .nav-menu a[aria-current="page"]{
   color:#fff;
   background:linear-gradient(180deg,#8A50E8,#6B33D9);
@@ -265,7 +466,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 .scene{
   position:absolute; inset:0 auto auto 0; width:66%; height:700px;
   background:
-    linear-gradient(180deg, rgba(239,220,253,.18) 0%, rgba(239,220,253,0) 30%, rgba(233,216,251,.32) 100%),
+    linear-gradient(180deg, var(--scene-veil-a) 0%, var(--scene-veil-mid) 30%, var(--scene-veil-b) 100%),
     url("../assets/misty-hall.jpg") left 44% / cover no-repeat;
   filter:saturate(1.12) contrast(1.04);
   pointer-events:none;
@@ -299,7 +500,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   position:absolute; top:0; left:0; width:740px; height:100%; direction:ltr;
   display:flex; align-items:flex-start; justify-content:flex-start; gap:0;
   padding-inline-start:0;
-  filter:drop-shadow(0 24px 28px rgba(43,10,110,.20));
+  filter:drop-shadow(0 24px 28px var(--fig-shadow));
 }
 /* the PNG keeps its own aspect ratio: a flex item would otherwise take the
    PNG's raw pixel width as its basis and stretch the figure sideways */
@@ -312,8 +513,8 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 /* the ribbon's skirt: opaque from the ribbon's own bottom colour down to the
    hero's ground colour, so nothing of the figures can show below the crest */
 .hero-skirt{
-  position:absolute; inset-inline:0; top:730px; height:78px; z-index:3;
-  background:linear-gradient(180deg,#6B33D9 0%,#7A45DF 34%,#E8D6FA 100%);
+  position:absolute; inset-inline:0; top:730px; bottom:0; z-index:3;
+  background:var(--skirt);
   pointer-events:none;
 }
 
@@ -327,7 +528,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 .petals span{
   position:absolute; top:0;
   width:var(--w,14px); height:calc(var(--w,14px) * .78);
-  background:linear-gradient(135deg,#FDE3F0 0%,#F6B6D6 55%,#E989BB 100%);
+  background:linear-gradient(135deg,var(--petal-1) 0%,var(--petal-2) 55%,var(--petal-3) 100%);
   border-radius:56% 6% 56% 56%;
   opacity:0;
   animation:petal-fall var(--dur,13s) linear var(--delay,0s) infinite;
@@ -377,7 +578,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 
 .hero-ribbon{
   position:absolute; inset-inline:0; top:560px; width:100%; height:170px;
-  z-index:3; pointer-events:none;  filter:drop-shadow(0 10px 18px rgba(40,20,90,.16));
+  z-index:3; pointer-events:none;  filter:drop-shadow(0 10px 18px var(--rib-shadow));
 }
 /* the desktop crest is drawn for a 1440-wide page; squeezed into a phone it
    collapses into a squiggle, so the same SVG carries a second, flatter crest
@@ -391,10 +592,10 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 .step-disc{
   display:grid; place-items:center;
   width:112px; height:112px; border-radius:50%;
-  background:radial-gradient(60% 55% at 34% 22%, #FFFFFF 0%, rgba(255,255,255,.92) 32%, rgba(233,220,252,.94) 62%, rgba(206,178,246,.98) 100%);
+  background:radial-gradient(60% 55% at 34% 22%, var(--disc-1) 0%, var(--disc-2) 32%, var(--disc-3) 62%, var(--disc-4) 100%);
   box-shadow:
-    0 14px 26px -14px rgba(43,10,110,.42),
-    inset 0 0 0 1px rgba(255,255,255,.9),
+    0 14px 26px -14px var(--disc-shadow),
+    inset 0 0 0 1px var(--disc-hi),
     inset 0 -8px 18px -10px rgba(124,77,238,.55);
   transition:transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
 }
@@ -413,10 +614,10 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 .step-disc img[src$="checklist.png"]{ height:60.4%; width:53.0%; }
 .step-disc img[src$="trophy.png"]   { height:63.0%; width:49.8%; }
 .step span{ font-size:19px; font-weight:700; color:var(--v-900); white-space:nowrap; }
-.step:hover .step-disc{ transform:translateY(-4px); box-shadow:0 18px 34px -14px rgba(43,10,110,.5), inset 0 0 0 1px rgba(255,255,255,.95); }
+.step:hover .step-disc{ transform:translateY(-4px); box-shadow:0 18px 34px -14px var(--disc-shadow-h), inset 0 0 0 1px var(--surf-hi); }
 .step-link{
   position:relative; flex:0 0 135px; height:2px; margin-top:55px; border-radius:2px;
-  background:repeating-linear-gradient(90deg, rgba(124,77,238,.55) 0 7px, rgba(124,77,238,0) 7px 15px);
+  background:repeating-linear-gradient(90deg, var(--dash) 0 7px, rgba(124,77,238,0) 7px 15px);
 }
 .step-link::after{
   content:""; position:absolute; left:50%; top:50%; width:7px; height:7px;
@@ -436,20 +637,20 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   display:flex; flex-direction:row-reverse; gap:20px; align-items:center;
   padding:26px 28px; min-height:238px;
   background:
-    radial-gradient(92% 82% at 86% 0%, rgba(96,226,214,.30) 0%, rgba(96,226,214,0) 58%),
-    linear-gradient(180deg, rgba(255,255,255,.97) 0%, rgba(240,232,255,.92) 100%);
-  border:1px solid rgba(255,255,255,.9);
+    radial-gradient(92% 82% at 86% 0%, var(--card-teal) 0%, rgba(96,226,214,0) 58%),
+    linear-gradient(180deg, var(--surf-strong) 0%, var(--card-b) 100%);
+  border:1px solid var(--surf-hi-2);
   border-radius:var(--r-l);
   box-shadow:var(--sh-2);
   transition:transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
 }
 .card::after{
   content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
-  background:linear-gradient(118deg, rgba(255,255,255,0) 36%, rgba(255,255,255,.62) 46%, rgba(255,255,255,0) 58%);
+  background:linear-gradient(118deg, rgba(255,255,255,0) 36%, var(--card-gloss) 46%, rgba(255,255,255,0) 58%);
 }
 .card:hover{ transform:translateY(-4px); box-shadow:var(--sh-3); }
 .card-ico{ flex:0 0 auto; width:150px; height:150px; }
-.card-ico img{ width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 10px 16px rgba(43,10,110,.18)); }
+.card-ico img{ width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 10px 16px var(--ico-shadow)); }
 .card h3{ font-family:var(--font-d); font-size:21px; font-weight:700; color:var(--ink); line-height:1.5; }
 .card p{ margin-top:6px; font-size:15px; line-height:1.8; color:var(--ink-mute); }
 .card-link{ display:inline-flex; align-items:center; gap:8px; margin-top:12px; font-size:14px; font-weight:700; color:var(--v-600); }
@@ -488,26 +689,26 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 
 /* ---------------------------------------------------------------- library */
 .section--library{
-  background:linear-gradient(180deg,var(--sect-b) 0%,var(--lib-a) 26%,#E4CDFB 62%,var(--lib-b) 100%);
+  background:linear-gradient(180deg,var(--sect-b) 0%,var(--lib-a) 26%,var(--lib-m) 62%,var(--lib-b) 100%);
   padding:8px 0 56px;
 }
 .lib-grid{ display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:41px; margin-top:14px; }
 .lib{
   position:relative; padding:18px; min-height:214px;
-  background:rgba(255,255,255,.94);
-  border:1px solid rgba(255,255,255,.9);
+  background:var(--tile);
+  border:1px solid var(--surf-hi-2);
   border-radius:var(--r-l);
   box-shadow:var(--sh-2);
   transition:transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
 }
 .lib:hover{ transform:translateY(-4px); box-shadow:var(--sh-3); }
 .lib-ico{ position:absolute; inset-inline-end:14px; top:12px; width:126px; height:126px; }
-.lib-ico img{ width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 10px 16px rgba(43,10,110,.20)); }
+.lib-ico img{ width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 10px 16px var(--fig-shadow)); }
 .lib h3{ margin-top:96px; font-family:var(--font-d); font-size:19px; font-weight:700; color:var(--ink); }
 .lib p{ margin-top:6px; font-size:14.5px; line-height:1.7; color:var(--ink-mute); }
 
 /* ---------------------------------------------------------------- cta */
-.section--cta{ padding:56px 0 64px; background:linear-gradient(180deg,var(--lib-b) 0%,#E4C9FB 34%,var(--sect-b) 100%); }
+.section--cta{ padding:56px 0 64px; background:linear-gradient(180deg,var(--lib-b) 0%,var(--cta-m) 34%,var(--sect-b) 100%); }
 .cta-band{
   position:relative; overflow:hidden;
   display:flex; align-items:center; gap:26px;
@@ -517,7 +718,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
     radial-gradient(120% 160% at 12% 10%, rgba(150,96,246,.55) 0%, rgba(84,39,163,0) 55%),
     url("../assets/extracted/hospital-scene.png") center 64% / cover no-repeat,
     linear-gradient(135deg,#5B25BE 0%,#4A17B0 48%,#3B0A9E 100%);
-  box-shadow:var(--sh-4), inset 0 1px 0 rgba(255,255,255,.22);
+  box-shadow:var(--sh-4), inset 0 1px 0 var(--surf-hi-2);
 }
 .cta-band::before{
   content:""; position:absolute; inset:0; pointer-events:none;
@@ -540,7 +741,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 /* ---------------------------------------------------------------- footer */
 .footer{
   position:relative; padding:16px 0 24px;
-  background:linear-gradient(180deg,var(--sect-b) 0%,var(--foot-a) 14%,#EEDDFB 38%,#DDC0FA 68%,var(--foot-b) 100%);
+  background:linear-gradient(180deg,var(--sect-b) 0%,var(--foot-a) 14%,var(--foot-m1) 38%,var(--foot-m2) 68%,var(--foot-b) 100%);
 }
 .foot-grid{ display:grid; grid-template-columns:1.5fr .72fr .72fr; gap:48px; align-items:start; padding-top:56px; }
 .foot-brand{ padding-inline-end:40px; }
@@ -556,20 +757,20 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   gap:16px; font-size:13.5px; color:var(--v-900);
 }
 .foot-bar .made{ display:inline-flex; align-items:center; gap:8px; }
-.foot-bar .made .hf{ color:#E0459A; }
+.foot-bar .made .hf{ color:var(--heart); }
 .foot-bar .dev-by{ display:inline-flex; align-items:center; gap:10px; font-weight:600; }
 .foot-bar .dev-by img{ height:26px; width:auto; }
 
 /* NILO's mark floating on screen, bottom-left — the logo is transparent, so it
    sits on the page with no chip behind it */
 .brand-fab{
-  position:fixed; left:22px; bottom:20px; z-index:50;   /* physical left: the owner asked for the bottom-left corner */
+  position:fixed; left:22px; bottom:32px; z-index:50;   /* physical left: the owner asked for the bottom-left corner */
   display:block; line-height:0;
-  filter:drop-shadow(0 8px 18px rgba(43,10,110,.28));
+  filter:drop-shadow(0 8px 18px var(--fab-sh));
   transition:transform var(--dur) var(--ease), filter var(--dur) var(--ease);
 }
 .brand-fab img{ width:112px; height:auto; }
-.brand-fab:hover{ transform:translateY(-3px); filter:drop-shadow(0 12px 22px rgba(43,10,110,.36)); }
+.brand-fab:hover{ transform:translateY(-3px); filter:drop-shadow(0 12px 22px var(--fab-sh)); }
 
 /* ---------------------------------------------------------------- motion */
 @media (prefers-reduced-motion: reduce){
@@ -603,10 +804,23 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 @media (max-width:960px){
   .nav{ margin-top:14px; }
   .nav-links{ display:none; }
-  .nav-burger{ margin-inline-start:auto; }
+  /* the account pair, the switch and the ☰ are one cluster at the bar's far
+     end: the free space is spent BEFORE it — between the wordmark and the
+     cluster — instead of inside it, so the brand keeps its air and the
+     buttons are never glued to it */
+  .nav-auth{ margin-inline-start:auto; }
+  .nav-burger{ margin-inline-start:0; }
   .nav[data-open="true"] .nav-links{ left:0; width:100%; }
 
-  .scene{ height:520px; }
+  /* the hall is the hero's own ground, not a panel beside the copy: it runs the
+     full width and reaches down behind the team instead of fading out before
+     them. The mask only lets it go at the far edge and under the band */
+  .scene{
+    width:100%; height:100%;
+    background-position:left 38%;
+    -webkit-mask-image:radial-gradient(152% 120% at 14% 24%, #000 58%, rgba(0,0,0,.5) 82%, transparent 100%);
+    mask-image:radial-gradient(152% 120% at 14% 24%, #000 58%, rgba(0,0,0,.5) 82%, transparent 100%);
+  }
   .hero-grid{ grid-template-columns:1fr; min-height:auto; padding-top:8px; }
   .hero-copy{ padding-top:120px; padding-inline-start:0; text-align:center; }
   /* the copy now sits over the hall, so a pink mist lifts it off the photo.
@@ -616,9 +830,9 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
     content:""; position:absolute; z-index:-1; pointer-events:none;
     inset:-26px -20px -20px;
     background:
-      radial-gradient(58% 46% at 52% 38%, rgba(255,214,239,1) 0%, rgba(255,214,239,.72) 42%, rgba(255,214,239,0) 78%),
-      radial-gradient(54% 42% at 26% 66%, rgba(255,214,239,.85) 0%, rgba(255,214,239,0) 76%),
-      radial-gradient(54% 42% at 82% 72%, rgba(252,236,255,.8) 0%, rgba(252,236,255,0) 76%);
+      radial-gradient(58% 46% at 52% 38%, rgba(var(--mist-a),1) 0%, rgba(var(--mist-a),.72) 42%, rgba(var(--mist-a),0) 78%),
+      radial-gradient(54% 42% at 26% 66%, rgba(var(--mist-a),.85) 0%, rgba(var(--mist-a),0) 76%),
+      radial-gradient(54% 42% at 82% 72%, rgba(var(--mist-b),.8) 0%, rgba(var(--mist-b),0) 76%);
   }
   .hero-lead{ margin-inline:auto; }
   .hero-actions{ justify-content:center; }
@@ -628,7 +842,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   .hero-actions .btn--primary{
     background:linear-gradient(180deg, rgba(138,80,232,.86) 0%, rgba(107,51,217,.86) 52%, rgba(88,35,194,.9) 100%);
   }
-  .hero-actions .btn--ghost{ background:rgba(255,255,255,.68); }
+  .hero-actions .btn--ghost{ background:var(--ghost-bg); }
 
   /* the hero opens in one breath: words first, then the team rising out of the
      band, each figure a beat after the one before it */
@@ -664,6 +878,9 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   .fig-robot { height:238px; width:calc(238px * 346 / 669); margin-top:182px; margin-inline-start:-22px; }
   .fig-child { height:270px; width:calc(270px * 339 / 789); margin-top:161px; margin-inline-start:-19px; }
   .hero-ribbon{ top:770px; }
+  /* the skirt runs from the ribbon box's bottom edge all the way to the hero's
+     floor, so the band is never cut off with a strip of photo under it */
+  .hero-skirt{ top:940px; bottom:0; }
 
   /* the five discs stay on ONE row, exactly as on the desktop */
   .journey{ margin-top:-14px; padding:24px 0 20px; }
@@ -675,10 +892,13 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   .cards-6{ grid-template-columns:repeat(2,minmax(0,1fr)); }
   .lib-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); }
   .lib{ min-height:280px; }
-  .cta-band{ flex-wrap:wrap; justify-content:center; padding:34px 28px; text-align:center; }
-  .cta-copy{ order:1; flex:1 1 100%; }
+  /* the band reads top to bottom: the mark, the words, and the team standing in
+     the band's own lower half, cut by its bottom edge exactly like the hero */
+  .cta-band{ flex-direction:column; align-items:center; gap:0; padding:34px 28px 0; text-align:center; }
+  .cta-logo{ order:1; }
+  .cta-copy{ order:2; flex:0 0 auto; margin-top:22px; }
   .cta-copy p{ margin-inline:auto; }
-  .cta-figs{ order:2; } .cta-logo{ order:3; }
+  .cta-figs{ order:3; justify-content:center; align-items:flex-end; margin-top:20px; margin-bottom:-46px; }
   .cta-logo img{ width:130px; height:130px; }
   .foot-grid{ grid-template-columns:1fr 1fr; gap:36px; }
   .foot-brand{ grid-column:1 / -1; padding-inline-end:0; }
@@ -694,6 +914,9 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   .wordmark{ font-size:15px; }
   .nav-auth{ gap:6px; }
   .nav-btn{ min-height:34px; padding:0 11px; font-size:12.5px; }
+  /* one button stays in the bar, the other moves into the ☰ card */
+  .nav-auth .btn--ghost{ display:none; }
+  .nav-menu .m-auth{ display:flex; }
   .nav-burger{ width:38px; height:38px; }
   .nav-menu{ width:min(280px, calc(100vw - 44px)); }
 
@@ -721,7 +944,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   /* the band is tall enough to hold the whole disc row on solid colour, and
      only then fades into the section */
   .hero-ribbon{ top:540px; }
-  .hero-skirt{ top:710px; height:150px; background:linear-gradient(180deg,#6B33D9 0%,#6B33D9 40%,#CFAFF8 72%,#E8D6FA 100%); }
+  .hero-skirt{ top:710px; bottom:0; background:var(--skirt-m); }
   /* the petals are drawn at desktop scale: on a phone they shrink and their
      diagonal sweep shortens with --sp, or they would fly off the screen */
   .petals{ height:960px; }
