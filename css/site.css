@@ -467,7 +467,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   position:absolute; inset:0 auto auto 0; width:66%; height:700px;
   background:
     linear-gradient(180deg, var(--scene-veil-a) 0%, var(--scene-veil-mid) 30%, var(--scene-veil-b) 100%),
-    url("../assets/misty-hall.jpg") left 44% / cover no-repeat;
+    url("../assets/misty-hall.webp") left 44% / cover no-repeat;
   filter:saturate(1.12) contrast(1.04);
   pointer-events:none;
   -webkit-mask-image:radial-gradient(100% 92% at 4% 24%, #000 52%, rgba(0,0,0,.5) 76%, transparent 99%);
@@ -571,6 +571,9 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
 .petals span:nth-child(14){ left:43%; --w:18px; --dur:12s;   --delay:-4.5s;  --o:.85; --drift:-124px }
 .petals span:nth-child(15){ left:63%; --w:12px; --dur:14.5s; --delay:-12.5s; --o:.65; --drift:-180px }
 .petals span:nth-child(16){ left:81%; --w:15px; --dur:10.8s; --delay:-3.2s;  --o:.8;  --drift:-136px }
+/* once the hero is out of view the fall is frozen — 28 endless animations behind
+   a blurred sticky bar are a per-frame cost a phone pays for nothing */
+.top.is-away .petals span{ animation-play-state:paused; }
 .petals--front span:nth-child(9){  left:15%; --w:17px; --dur:11.5s; --delay:-4.5s; --o:.6;  --drift:-162px }
 .petals--front span:nth-child(10){ left:39%; --w:19px; --dur:9.8s;  --delay:-8.5s; --o:.7;  --drift:-116px }
 .petals--front span:nth-child(11){ left:63%; --w:14px; --dur:13s;   --delay:-1.8s; --o:.55; --drift:-186px }
@@ -608,11 +611,11 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
    that even the corner of the widest one stays 11px inside the circle. Percentages
    of the disc, so a smaller disc at a smaller breakpoint needs no extra rules. */
 .step-disc img{ flex:0 0 auto; object-fit:contain; }
-.step-disc img[src$="cap.png"]      { height:57.3%; width:56.3%; }
-.step-disc img[src$="gear.png"]     { height:58.7%; width:54.8%; }
-.step-disc img[src$="growth.png"]   { height:55.1%; width:58.5%; }
-.step-disc img[src$="checklist.png"]{ height:60.4%; width:53.0%; }
-.step-disc img[src$="trophy.png"]   { height:63.0%; width:49.8%; }
+.step-disc img[src$="cap.webp"]      { height:57.3%; width:56.3%; }
+.step-disc img[src$="gear.webp"]     { height:58.7%; width:54.8%; }
+.step-disc img[src$="growth.webp"]   { height:55.1%; width:58.5%; }
+.step-disc img[src$="checklist.webp"]{ height:60.4%; width:53.0%; }
+.step-disc img[src$="trophy.webp"]   { height:63.0%; width:49.8%; }
 .step span{ font-size:19px; font-weight:700; color:var(--v-900); white-space:nowrap; }
 .step:hover .step-disc{ transform:translateY(-4px); box-shadow:0 18px 34px -14px var(--disc-shadow-h), inset 0 0 0 1px var(--surf-hi); }
 .step-link{
@@ -716,7 +719,7 @@ h1,h2,h3,h4,.wordmark{ letter-spacing:0; }
   background:
     linear-gradient(135deg, rgba(59,10,158,.90) 0%, rgba(74,23,176,.82) 46%, rgba(52,8,140,.92) 100%),
     radial-gradient(120% 160% at 12% 10%, rgba(150,96,246,.55) 0%, rgba(84,39,163,0) 55%),
-    url("../assets/extracted/hospital-scene.png") center 64% / cover no-repeat,
+    url("../assets/extracted/hospital-scene.webp") center 64% / cover no-repeat,
     linear-gradient(135deg,#5B25BE 0%,#4A17B0 48%,#3B0A9E 100%);
   box-shadow:var(--sh-4), inset 0 1px 0 var(--surf-hi-2);
 }
